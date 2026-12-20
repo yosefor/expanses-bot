@@ -2,7 +2,7 @@
   "name": "expenses-bot",
   "version": "1.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "WhatsApp bot that collects expenses: send '<amount> <reason>', get a ✅ reaction; send 'סיכום' for a summary.",
   "engines": {
